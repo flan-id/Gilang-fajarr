@@ -1,0 +1,245 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Gilang Fajar Ramdani | Digital Space</title>
+    
+    <!-- Google Fonts: Space Grotesk & Inter -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600&family=Space+Grotesk:wght@400;600;700&display=swap" rel="stylesheet">
+    
+    <!-- Font Awesome untuk Ikon -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    
+    <!-- CSS Utama -->
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- Efek Latar Belakang Aurora -->
+    <div class="aurora-bg">
+        <div class="aurora-blob aurora-1"></div>
+        <div class="aurora-blob aurora-2"></div>
+        <div class="aurora-blob aurora-3"></div>
+    </div>
+
+    <!-- Efek Cursor Glow -->
+    <div class="cursor-glow"></div>
+
+<section id="opening-screen">
+    <!-- Bagian Loading -->
+    <div class="loading-state" id="loading-state">
+        <div class="loader-spinner"></div>
+        <p>Bentar, lagi loading...</p>
+    </div>
+    
+    <!-- Bagian Intro -->
+    <div class="intro-content hidden" id="intro-content">
+        <h1 class="welcome-title fade-up">Wilujeng Sumping!</h1>
+        
+        <div class="typing-container fade-up" style="animation-delay: 0.3s;">
+            <span id="typing-text"></span><span class="cursor">|</span>
+        </div>
+        
+        <h2 id="intro-subtitle" class="sub-title js-hidden">dari SMP IBNU HANAFIYAH</h2>
+        
+        <button id="enter-btn" class="magnetic-btn premium-btn js-hidden">
+            <span>Kepoin Yuk</span> <i class="fa-solid fa-arrow-right"></i>
+        </button>
+    </div>
+</section>
+
+    <!-- KONTEN UTAMA -->
+    <main id="main-content" class="hidden">
+        
+        <!-- Hero Section -->
+        <section id="hero" class="container">
+            <div class="hero-grid">
+                <div class="hero-text reveal">
+                    <div class="badge">Kenalan Kuy!</div>
+                    <h1 class="hero-heading">halo semua!</h1>
+                    <h1 class="hero-name text-gradient"> saya Gilang Fajar R.</h1>
+                    <h3 class="hero-role">Student • Future Banker • Tech & Law Enthusiastt</h3>
+                    <p class="hero-desc glass-panel">
+                        Website ini sengaja gue bikin buat seru-seruan sekaligus media kenalan pas kegiatan MPLS. Makasih banyak ya udah mau mampir. Habis liat-liat, jangan lupa sapa gue pas ketemu di sekolah, oke?
+                    </p>
+                    <div class="hero-actions">
+                        <a href="#about" class="premium-btn">Tentang Gue</a>
+                        <a href="#social" class="outline-btn">Ajak Chat</a>
+                    </div>
+                </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Informasi Singkat Section -->
+        <section id="info" class="container section-padding">
+            <h2 class="section-title reveal">Sedikit Data Diri</h2>
+            <div class="info-grid reveal delay-1">
+                <div class="info-card glass-card">
+                    <i class="fa-solid fa-user icon-gradient"></i>
+                    <div class="info-content">
+                        <span class="info-label">Nama Lengkap</span>
+                        <span class="info-value">Gilang Fajar Ramdani</span>
+                    </div>
+                </div>
+                <div class="info-card glass-card">
+                    <i class="fa-solid fa-building-columns icon-gradient"></i>
+                    <div class="info-content">
+                        <span class="info-label">Alumni</span>
+                        <span class="info-value">SMP Ibnu Hanafiah</span>
+                    </div>
+                </div>
+                <div class="info-card glass-card">
+                    <i class="fa-solid fa-school icon-gradient"></i>
+                    <div class="info-content">
+                        <span class="info-label">sekolah baru</span>
+                        <span class="info-value">SMK Al-Muhsinin</span>
+                    </div>
+                </div>
+                <div class="info-card glass-card">
+                    <i class="fa-solid fa-briefcase icon-gradient"></i>
+                    <div class="info-content">
+                        <span class="info-label">Jurusan</span>
+                        <span class="info-value">Layanan Perbankan</span>
+                    </div>
+                </div>
+                <div class="info-card glass-card">
+                    <i class="fa-solid fa-location-dot icon-gradient"></i>
+                    <div class="info-content">
+                        <span class="info-label">Basecamp</span>
+                        <span class="info-value">Kabupaten Bandung</span>
+                    </div>
+                </div>
+<!-- Baris Umur -->
+<div class="info-card glass-card">
+    <i class="fa-solid fa-cake-candles icon-gradient"></i>
+    <div class="info-content">
+        <span class="info-label">Umur</span>
+        <span class="info-value">16 Tahun (Masih muda kok)</span>
+    </div>
+</div>
+
+<!-- Baris Cita-cita (Hukum) -->
+<div class="info-card glass-card">
+    <i class="fa-solid fa-gavel icon-gradient"></i> <!-- Ikon palu hakim -->
+    <div class="info-content">
+        <span class="info-label">Cita-cita</span>
+        <span class="info-value">Hakim</span>
+    </div>
+</div>
+
+            </div>
+        </section>
+
+        <!-- Tentang Saya Section -->
+        <section id="about" class="container section-padding">
+            <div class="about-container glass-card reveal">
+                <h2 class="section-title">Gue Tuh Orang yang Kayak Gimana Sih?</h2>
+                <div class="about-text">
+                    <p>Biar gak penasaran, nih gue kasih bocoran sedikit.</p>
+                    <p>Gue tuh tipe pelajar yang suka banget ngebahas hal-hal bau teknologi, desain digital, dunia coding, sampai urusan bisnis dan hukum! Buat gue, belajar hal baru itu seru dan nagih banget. Jadi, jangan heran kalau gue suka tiba-tiba sibuk nyobain ini-itu demi nyari pengalaman baru.</p>
+                    <p>Nah, di luar rutinitas ngerjain tugas sekolah, gue juga punya ketertarikan sama dunia edukasi online dan pernak-pernik hukum di dalamnya. Punya prinsip hidup mandiri itu wajib banget menurut gue. Tapi biar otak gak kaku-kaku amat gara-gara mikirin logika terus, biasanya gue seimbangin dengan nulis kreatif atau sekadar baca karya literatur.</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- Hobi & Minat Section -->
+        <section id="hobbies" class="container section-padding">
+            <h2 class="section-title reveal">Hal yang Sering Gue Mainin (Pastinya bukan mainin perasaan orang!)</h2>
+            <div class="hobbies-grid reveal delay-1">
+                <div class="hobby-card glass-card hover-glow">
+                    <i class="fa-solid fa-laptop-code"></i>
+                    <span>Coding</span>
+                </div>
+                <div class="hobby-card glass-card hover-glow">
+                    <i class="fa-solid fa-globe"></i>
+                    <span>Web Dev</span>
+                </div>
+                <div class="hobby-card glass-card hover-glow">
+                    <i class="fa-solid fa-book-open"></i>
+                    <span>Membaca</span>
+                </div>
+<div class="hobby-card glass-card hover-glow">
+    <i class="fa-solid fa-lightbulb"></i>
+    <span>Belajar Hal Baru</span>
+</div>
+<div class="hobby-card glass-card hover-glow">
+    <i class="fa-solid fa-heart-crack"></i>
+    <span>Menyukai Mu</span>
+</div>
+
+                <div class="hobby-card glass-card hover-glow">
+                    <i class="fa-solid fa-pen-nib"></i>
+                    <span>Desain</span>
+                </div>
+<!-- Bagian Hobi -->
+<div class="hobby-card glass-card hover-glow">
+    <i class="fa-solid fa-microchip"></i>
+    <span>Teknologi</span>
+</div>
+
+<div class="hobby-card glass-card hover-glow">
+    <i class="fa-solid fa-eraser"></i> 
+    <span>Belajar Melupakan</span>
+</div>
+
+            </div>
+        </section>
+
+        <!-- Gallery Section -->
+<section id="gallery" class="container section-padding">
+    <h2 class="section-title reveal">Isi Galeri</h2>
+    <div class="gallery-grid reveal delay-1">
+        <!-- Contoh 1 item, ulangi untuk item lainnya -->
+        <div class="gallery-item glass-card locked-item" data-message="eaaaa... kepo ya ma muka gw? gw ganteng kok 😝. Cuman jarang foto aja, jadi ya gaada foto. whehehwh">
+            <i class="fa-solid fa-lock lock-icon"></i>
+            <p class="lock-text">Klik untuk melihat gambar</p>
+        </div>
+        <!-- Copy paste div class="gallery-item..." di atas untuk menambah kotak lain -->
+    </div>
+</section>
+
+
+        <!-- Social Media Section -->
+        <section id="social" class="container section-padding">
+            <h2 class="section-title reveal text-center">Gak Usah Malu, Gas Akrab!</h2>
+            <div class="social-grid reveal delay-1">
+<!-- Ganti link di bawah dengan link Instagram kamu yang lengkap -->
+<a href="https://www.instagram.com/gilangfajarr6" target="_blank" class="social-card glass-card magnetic-btn">
+    <i class="fa-brands fa-instagram"></i>
+    <span>Instagram</span>
+</a>
+
+                <a href="https://wa.me/6283196269752" class="social-card glass-card magnetic-btn">
+                    <i class="fa-brands fa-whatsapp"></i>
+                    <span>WhatsApp</span>
+                </a>
+                <a href="gilangpratamar62@gmail.com" class="social-card glass-card magnetic-btn">
+                    <i class="fa-regular fa-envelope"></i>
+                    <span>Email</span>
+                </a>
+                <a href="gilang.gac.or.id" class="social-card glass-card magnetic-btn">
+                    <i class="fa-solid fa-link"></i>
+                    <span>Website</span>
+                </a>
+            </div>
+        </section>
+    </main>
+
+    <!-- Footer -->
+    <footer class="glass-footer hidden" id="main-footer">
+        <div class="container footer-content">
+            <p>Dibuat dengan <i class="fa-solid fa-heart text-purple"></i> oleh <strong>Gilang Fajar Ramdani</strong></p>
+            <p class="footer-school">SMK Al-Muhsinin</p>
+            <div class="footer-divider"></div>
+            <p class="footer-thanks">Keren kan? Makasih udah mampir, ya.<br>Sampai Ketemu di Kelas!</p>
+        </div>
+    </footer>
+
+    <!-- JS Utama -->
+    <script src="script.js"></script>
+</body>
+</html>
